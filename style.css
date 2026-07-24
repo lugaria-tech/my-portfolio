@@ -31,7 +31,7 @@ body {
 
 .container .header {
   display: flex;
-  flex-direction: row-reverse;
+  flex-direction: column-reverse;
   justify-content: space-between;
   /* align-items: center; */
   padding: 3rem;
@@ -41,7 +41,7 @@ body {
   font-size: 6rem;
   font-weight: 900;
   color: #15e9ec;
-  align-self: flex-end;
+  align-self: center;
   z-index: 1;
 }
 
